@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StartCell – Assistência Técnica & Acessórios</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos externos -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ═══════════════════════════════════════
+     NAVEGAÇÃO
+════════════════════════════════════════ -->
+    <nav id="navbar">
+      <div class="nav-logo">Start<span>Cell</span></div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li>
+          <a href="https://wa.me/5534991475921" target="_blank" class="nav-cta"
+            >📲 WhatsApp</a
+          >
+        </li>
+      </ul>
+
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-glow"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge">Assistência Técnica Especializada</div>
+        <h1 class="hero-title">
+          Sua Loja<br />
+          de <span>Celulares</span><br />
+          de Confiança
+        </h1>
+        <p class="hero-sub">
+          Assistência técnica profissional, acessórios originais e os melhores
+          preços da cidade. Tudo que seu smartphone precisa, num só lugar.
+        </p>
+        <div class="hero-btns">
+          <a
+            href="https://wa.me/5534991475921"
+            target="_blank"
+            class="btn-primary"
+            >💬 Fale Conosco</a
+          >
+          <a href="#servicos" class="btn-outline">Ver Serviços ↓</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">5000+</div>
+            <div class="stat-label">Clientes Atendidos</div>
+          </div>
+          <div>
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Satisfação</div>
+          </div>
+          <div>
+            <div class="stat-num">500+</div>
+            <div class="stat-label">Acessórios disponíveis</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mockup decorativo de celular -->
+      <div class="hero-visual">
+        <div class="phone-wrap">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+            <span class="phone-icon">📱</span>
+            <div class="phone-brand">StartCell</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     SERVIÇOS
+════════════════════════════════════════ -->
+    <section id="servicos">
+      <div class="section-header reveal">
+        <div class="section-label">O que fazemos</div>
+        <h2 class="section-title">Assistência <span>Técnica</span></h2>
+        <div class="divider"></div>
+        <p class="section-desc">
+          Serviços rápidos, confiáveis e com garantia. Seu aparelho em boas
+          mãos.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <span class="service-icon">🔧</span>
+          <h3>Troca de Tela</h3>
+          <p>
+            Telas originais ou de alta qualidade para as principais marcas.
+            Serviço ágil com garantia.
+          </p>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-icon">🔋</span>
+          <h3>Substituição de Bateria</h3>
+          <p>
+            Bateria fraca? Substituímos com peças de procedência e calibração
+            precisa.
+          </p>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-icon">💧</span>
+          <h3>Danos por Água</h3>
+          <p>
+            Limpeza ultrassônica e tratamento completo para aparelhos que
+            sofreram contato com líquidos.
+          </p>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-icon">🔌</span>
+          <h3>Conector de Carga</h3>
+          <p>
+            Carregando com dificuldade? Trocamos o conector USB-C, Lightning ou
+            micro-USB.
+          </p>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-icon">⚙️</span>
+          <h3>Software & Formatação</h3>
+          <p>
+            Restauração, atualização, remoção de vírus e configuração completa
+            do sistema.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     PRODUTOS
+════════════════════════════════════════ -->
+    <section id="produtos">
+      <div class="section-header reveal">
+        <div class="section-label">Loja de acessórios</div>
+        <h2 class="section-title">Nossos <span>Produtos</span></h2>
+        <div class="divider"></div>
+        <p class="section-desc">
+          Acessórios de qualidade para deixar seu celular completo e protegido.
+        </p>
+      </div>
+
+      <div class="products-grid">
+        <div class="product-card reveal">
+          <span class="product-emoji">📱</span>
+          <h4>Capinhas</h4>
+        </div>
+        <div class="product-card reveal">
+          <span class="product-emoji">🛡️</span>
+          <h4>Películas</h4>
+        </div>
+        <div class="product-card reveal">
+          <span class="product-emoji">🔌</span>
+          <h4>Carregadores</h4>
+        </div>
+        <div class="product-card reveal">
+          <span class="product-emoji">🎧</span>
+          <h4>Fones Sem Fio</h4>
+        </div>
+        <div class="product-card reveal">
+          <span class="product-emoji">🔊</span>
+          <h4>Caixas de Som</h4>
+        </div>
+        <div class="product-card reveal">
+          <span class="product-emoji">🧊</span>
+          <h4>Copos Térmicos</h4>
+        </div>
+        <div class="product-card reveal">
+          <span class="product-emoji">🖥️</span>
+          <h4>Suportes Veicular</h4>
+        </div>
+        <div class="product-card reveal">
+          <span class="product-emoji">🔦</span>
+          <h4>Cabos USB</h4>
+        </div>
+        <div class="product-card reveal">
+          <span class="product-emoji">🎁</span>
+          <h4>E muito mais!</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     SOBRE
+════════════════════════════════════════ -->
+    <section id="sobre">
+      <div class="about-visual reveal">
+        <div class="about-box">
+          <div class="about-box-stat">
+            <div class="num">3+</div>
+            <div class="lbl">Anos de Experiência</div>
+          </div>
+          <hr />
+          <div class="about-box-stat">
+            <div class="num">500+</div>
+            <div class="lbl">Aparelhos Consertados</div>
+          </div>
+          <hr />
+          <div class="about-box-stat">
+            <div class="num">⭐ 4.9</div>
+            <div class="lbl">Avaliação dos Clientes</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <div class="section-label">Quem somos</div>
+        <h2 class="section-title">A <span>StartCell</span></h2>
+        <div class="divider"></div>
+        <p class="section-desc">
+          Somos uma loja especializada em assistência técnica e acessórios para
+          celulares. Nosso compromisso é oferecer serviços rápidos, de qualidade
+          e com preços justos para todos os nossos clientes.
+        </p>
+        <ul class="about-list">
+          <li>Técnicos experientes e especializados</li>
+          <li>Peças de qualidade com procedência garantida</li>
+          <li>Orçamento gratuito e sem compromisso</li>
+          <li>Garantia em todos os serviços realizados</li>
+          <li>Atendimento personalizado e transparente</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     CONTATO
+════════════════════════════════════════ -->
+    <section id="contato">
+      <div class="section-header reveal">
+        <div class="section-label">Fale com a gente</div>
+        <h2 class="section-title">Entre em <span>Contato</span></h2>
+        <div class="divider" style="margin: 1rem auto 0"></div>
+        <p class="section-desc">
+          Mande mensagem, siga a gente no Instagram ou visite nossa loja.
+          Estamos prontos para te atender!
+        </p>
+      </div>
+
+      <div class="contact-cards">
+        <a
+          href="https://wa.me/5534991475921"
+          target="_blank"
+          class="contact-card reveal"
+        >
+          <div class="ico">💬</div>
+          <div class="lbl">WhatsApp</div>
+          <div class="val">(34) 99147-5921</div>
+        </a>
+        <a
+          href="https://www.instagram.com/startcellulares/"
+          target="_blank"
+          class="contact-card reveal"
+        >
+          <div class="ico">📸</div>
+          <div class="lbl">Instagram</div>
+          <div class="val">@startcellulares</div>
+        </a>
+        <a
+          href="https://wa.me/5534991475921?text=Olá!%20Gostaria%20de%20um%20orçamento."
+          target="_blank"
+          class="contact-card reveal"
+        >
+          <div class="ico">📋</div>
+          <div class="lbl">Orçamento</div>
+          <div class="val">Solicite já!</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     RODAPÉ
+════════════════════════════════════════ -->
+    <footer>
+      <div class="footer-logo">Start<span>Cell</span></div>
+      <p>© 2025 StartCell — Todos os direitos reservados.</p>
+      <div class="footer-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="https://www.instagram.com/startcellulares/" target="_blank"
+          >Instagram</a
+        >
+      </div>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a
+      href="https://wa.me/5534991475921"
+      target="_blank"
+      class="wa-float"
+      title="Falar no WhatsApp"
+      >💬</a
+    >
+
+    <!-- Script externo (carregado no final do body para melhor performance) -->
+    <script src="script.js"></script>
+  </body>
+</html>
